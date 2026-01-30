@@ -1,0 +1,9 @@
+{
+  "name": "Lumina Creative Studio",
+  "description": "The ultimate AI-powered content creation suite featuring thumbnail generation, video animation, multimodal analysis, and real-time voice assistance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
